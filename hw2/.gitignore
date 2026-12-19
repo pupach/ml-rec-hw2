@@ -1,0 +1,28 @@
+# Dataset and generated artifacts
+/data/
+/cache/
+*.gz
+*.tar
+*.tar.gz
+*.pkl
+*.pickle
+*.cbm
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.joblib
+*.bin
+*.npy
+*.npz
+*.parquet
+*.csv
+*.jsonl
+# Development
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+catboost_info/

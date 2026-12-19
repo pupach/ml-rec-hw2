@@ -1,0 +1,12 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.16.2
+scikit-learn==1.7.2
+catboost==1.2.10
+matplotlib==3.10.6
+threadpoolctl==3.5.0
+jupyterlab==4.4.7
+nbconvert==7.16.6
+ipykernel==6.30.1
+nbformat==5.10.4
+torch==2.6.0
