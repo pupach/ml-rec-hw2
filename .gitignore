@@ -1,0 +1,11 @@
+# Local work and dataset
+/work/
+/outputs/
+/data/
+/cache/
+*.gz
+*.tar.gz
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
